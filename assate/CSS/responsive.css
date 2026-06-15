@@ -1,0 +1,149 @@
+@media only screen and (max-width: 1200px){
+    #nevber-section{
+    position: inherit;
+    }
+}
+@media only screen and (max-width: 992px){
+    #header-section {
+    padding-top: 100px;
+    padding-bottom: 30px;
+    }
+    #header-section .hero-section .hero-left a{
+    margin-bottom: 20px;
+    display: inline-block;
+    }
+    #shampo-section .shampo .shampo-title h3{
+    font-size: 40px;
+    }
+    #item-section {
+    background: linear-gradient(90deg, #6C63FF 50%, #FF6584 50%);
+    flex-direction: column;
+    display: block;
+    }
+    #item-section .items .item-box{
+    width: 100%;
+    padding: 70px 0;
+    }
+    #item-section .items{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    }
+    #footer-section .footer-top{
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    }
+    #footer-section .footer-top .footer-top-right{
+    justify-content: center;
+    }
+    #footer-section .footer-mid{
+    grid-template-columns: repeat(2,1fr);
+    text-align: center;
+    gap: 40px;
+    }
+}
+@media only screen and (max-width: 768px){
+    #header-section .hero-section {
+    flex-direction: column-reverse;
+    }
+    #header-section .hero-section .hero-left,.hero-right{
+    width: 100%;
+    }
+    #header-section .hero-section .hero-right{
+        text-align: center;
+    }
+    #header-section .hero-section .hero-left{
+        margin-left: 20px;
+    }
+    #header-section .hero-section .hero-right img{
+    width: 90%;
+    }
+    #shampo-section {
+    background-image: linear-gradient(90deg, #6FDCFF 50%, #99E7FF 50%);
+    flex-direction: column;
+    }
+    #shampo-section .shampo{
+    flex-direction: column-reverse;
+    gap: 20px;
+    }
+    #shampo-section .shampo .shampo-title,.shampo-image{
+    width: 100%;
+    }
+    #shampo-section .shampo .shampo-image{
+    margin-left: 130px;
+    }
+    #dog-image-section .dog-images{
+    flex-direction: column;
+    }
+    #footer-section .footer-bottom{
+    flex-direction: column-reverse;
+    gap: 25px;
+    }
+    #footer-section .footer-bottom .footer-left span{
+    border-top: 1px solid gray;
+    padding-top: 5px;
+    }
+}
+@media only screen and (max-width: 576px){
+    #nevber-section .navber .nav-box-one a{
+    font-size: 15px;
+    }
+    #nevber-section .navber .nav-box-two img{
+    width: 100px;
+    }
+    #nevber-section .navber .nav-box-three{
+    align-items: center;
+    }
+    #nevber-section .navber .nav-box-three .nav-btn-one{
+    font-size: 30px ;
+    }
+    #nevber-section .navber .nav-box-three .nav-btn-two{
+    font-size: 25px;
+    }
+    #header-section .hero-section .hero-left h1{
+    font-size: 55px;
+    text-align: center;
+    }
+    #header-section .hero-section .hero-left {
+    text-align: center;
+    margin-left: 0;
+    }
+    #shampo-section .shampo .shampo-image {
+    margin-left: 80px;
+    }
+    #shampo-section .shampo .shampo-iamge img{
+    width: 90%;
+    margin-left: 0;
+    }
+    #shampo-section .shampo .shampo-title{
+    width: 95%;
+    }
+    #item-section .container2{
+    width: 100%;
+    }
+    #item-section .items{
+    flex-direction: column;
+    display: flex;
+    }
+    #item-section .items .item-box:nth-child(1){
+    background: #6C63FF;
+    }
+    #item-section .items .item-box:nth-child(4){
+    background: #FF6584;
+    }
+    #dog-image-section .dog-images{
+    flex-direction: column;
+    }
+    #footer-section .footer-mid{
+    gap: 10px;
+    }
+    #footer-section .footer-bottom{
+    flex-direction: column-reverse;
+    gap: 25px;
+    }
+    #footer-section .footer-bottom .footer-left span{
+    border-top: 1px solid gray;
+    padding-top: 5px;
+    }
+}

@@ -1,0 +1,320 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+body{
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container{
+    max-width: 1210px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 15px;
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+/* #nevber-section  */
+
+
+#nevber-section{
+    background: #FFD16E;
+    padding-top: 30px;
+    position: fixed;
+    width: 100%;
+}
+#nevber-section .navber{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+#nevber-section .navber .nav-box-one ul {
+    display: flex;
+    justify-content: flex-start;
+}
+#nevber-section .navber .nav-box-one a{
+    font-size: 25px;
+    color: #fff;
+    padding: 10px 20px 10px 0;
+    color: black;
+    font-weight: bold;
+}
+#nevber-section .navber .nav-box-three .nav-btn-one{
+    font-size: 50px;
+    color: white;
+}
+#nevber-section .navber .nav-box-three{
+    display: flex;
+    justify-content: flex-end;
+}
+#nevber-section .navber .nav-box-three .nav-btn-two{
+    font-size: 45px;
+    color: #A39C8C;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* .hero-section */
+
+
+#header-section {
+    background: #FFD16E;
+    padding-top: 150px;
+}
+#header-section .hero-section {
+    display: flex;
+    align-items: center;
+}
+#header-section .hero-section .hero-left,.hero-right{
+    width: 50%;
+}
+#header-section .hero-section .hero-left h1{
+    font-size: 80px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 40px;
+}
+#header-section .hero-section .hero-left a{
+    background: #6C63FF;
+    padding: 20px 30px;
+    font-size: 30px;
+    border-radius: 7px;
+    color: white;
+}
+#header-section .hero-section .hero-left a:hover{
+    background: #655fd1;
+}
+#header-section .hero-section .hero-right img{
+    width: 100%;
+}
+
+/* shampo-section */
+
+#shampo-section {
+    background-image: linear-gradient(90deg, #6FDCFF 50%, #99E7FF 50%);
+}
+#shampo-section .shampo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    text-align: center;
+    gap: 100px;
+}
+#shampo-section .shampo .shampo-title,.shampo-image{
+    width: 50%;
+}
+#shampo-section .shampo .shampo-title h3{
+    font-size: 60px;
+    color: #233263;
+}
+#shampo-section .shampo .shampo-title p{
+    font-size: 20px;
+    color: #233263;
+    margin-bottom: 20px;
+}
+#shampo-section .shampo .shampo-iamge img{
+    width: 100%;
+    margin-left: 70px;
+}
+
+/* item-section */
+
+#item-section {
+    background: linear-gradient(90deg, #6C63FF 50%, #FF6584 50%);
+}
+#item-section .container2{
+    max-width: 1540px;
+    margin: auto;
+}
+#item-section .items{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    
+}
+#item-section .items .item-box{
+    width: 50%;
+    padding: 70px 0;
+}
+#item-section .items .item-box span{
+    display: block;
+    margin: 10px 0 30px;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+#item-section .items .item-box a{
+    margin-top: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 15px 30px;
+    color: white;
+    font-size: 25px;
+    display: inline-block;
+}
+#item-section .items .item-box a:hover{
+    background: #abaaad;
+}
+#item-section .items .item-box:nth-child(2){
+    background: #C0F37E;
+}
+#item-section .items .item-box:nth-child(3){
+    background: #FFE458;
+}
+
+/* account-section */
+
+#account-section h3{
+    font-size: 60px;
+    text-align: center;
+    color: #FFD16E;
+    margin-top: 15px;
+}
+#account-section a{
+    font-size: 40px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    margin-bottom: 10px;
+}
+
+/* dog-image-section */
+
+#dog-image-section {
+    margin-top: 50px;
+}
+#dog-image-section .dog-images{
+    display: flex;
+}
+#dog-image-section .dog-images .image img{
+    width: 100%;
+}
+
+/* tail-section */
+
+#tail-section {
+    background: #FF6584;
+    margin-top: -4px;
+    padding: 20px;
+}
+#tail-section .tail{
+    text-align: center;
+}
+#tail-section .tail h3{
+    font-size: 50px;
+    margin-top: 30px;
+    color: white;
+}
+#tail-section .tail a{
+    font-size: 30px;
+    color: #fff;
+    font-weight: 900;
+    background: #6C63FF;
+    padding: 15px 30px;
+    border-radius: 5px;
+    margin: 20px 0 25px;
+    display: inline-block;
+}
+#tail-section .tail a:hover{
+    background: #655fd1;
+}
+
+/* footer-section */
+
+#footer-section {
+    background: #1F232D;
+    padding: 40px 0;
+}
+#footer-section .footer-top{
+    display: flex;
+    align-items: center;
+}
+#footer-section .footer-top .footer-top-left , .footer-top-right{
+    width: 100%;
+}
+#footer-section .footer-top .footer-top-right{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+#footer-section .footer-top .footer-top-right input{
+    width: 340px;
+    height: 66px;
+    text-align: center;
+    font-size :25px;
+    border: none
+}
+#footer-section .footer-top .footer-top-right button{
+    width: 202px ;
+    height: 66px;
+    background: #3F3D56;
+    color: #fff;
+    font-weight: bold;
+    font-size: 30px;
+    border: none;
+}
+
+#footer-section .footer-mid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin-top: 50px;
+    justify-content: space-between;
+    gap: 130px;
+}
+#footer-section .footer-mid .footer-box h3{
+    font-size: 30px;
+    color:#FFF;
+}
+#footer-section .footer-mid .footer-box ul{
+    margin-top: 20px;
+}
+#footer-section .footer-mid .footer-box ul li{
+    margin-top: 10px;
+}
+#footer-section .footer-mid .footer-box a{
+    font-size: 29px;
+    color: #fff;
+}
+#footer-section .footer-mid .footer-box a:hover{
+    color: gray;
+}
+
+#footer-section .footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 70px 0 30px;
+}
+#footer-section .footer-bottom .footer-left span{
+    font-size: 22px;
+    color: #fff;
+}
+#footer-section .footer-bottom .footer-right{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+#footer-section .footer-bottom .footer-right a{
+    color: #fff;
+    font-size: 19px;
+    border: 1px solid #fff;
+    padding: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    line-height: 20px;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+}
+
+/* END */
